@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #20201f; background: #faf8f4; font-family: Arial, sans-serif; }
+.topbar { height: 76px; padding: 0 8%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e8e2d9; }
+.brand { color: #20201f; text-decoration: none; font-weight: 800; letter-spacing: 2px; }
+.brand span { color: #a35d42; }
+nav { display: flex; gap: 28px; }
+nav a { color: #333; text-decoration: none; font-size: 14px; }
+.hero { min-height: 440px; padding: 65px 10%; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.eyebrow { color: #a35d42; font-size: 11px; font-weight: bold; letter-spacing: 2px; }
+h1 { font-family: Georgia, serif; font-size: clamp(48px, 6vw, 76px); line-height: .98; margin: 18px 0; }
+.intro { color: #68635e; line-height: 1.7; max-width: 360px; }
+.cta { display: inline-block; margin-top: 18px; padding: 14px 22px; color: white; background: #a35d42; text-decoration: none; font-size: 13px; }
+.hero-art { min-height: 300px; display: grid; place-items: center; background: linear-gradient(135deg, #d8c2ae, #8f6958); color: #fffaf3; }
+.hero-art span { font: bold 42px/1.1 Georgia, serif; letter-spacing: 5px; transform: rotate(-7deg); }
+.collection { padding: 55px 8%; background: #fff; }
+h2 { font: 38px Georgia, serif; margin: 10px 0 28px; }
+.products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.product-art { height: 210px; display: grid; place-items: center; background: #e9e2d9; color: #8c5d49; font: 22px Georgia, serif; }
+.product:nth-child(2) .product-art { background: #d6dce0; color: #43566a; }
+.product:nth-child(3) .product-art { background: #ead7d2; color: #925d62; }
+.product:nth-child(4) .product-art { background: #d8d2c8; color: #62594e; }
+.product-info { display: flex; justify-content: space-between; gap: 10px; padding-top: 12px; }
+h3 { margin: 0 0 7px; font-size: 15px; }
+.product-info p { margin: 0; color: #777; font-size: 12px; line-height: 1.5; }
+.product-info strong { white-space: nowrap; color: #a35d42; font-size: 14px; }
+.about { padding: 65px 10%; text-align: center; }
+.about p { color: #68635e; }
+footer { padding: 25px; text-align: center; color: #777; border-top: 1px solid #e8e2d9; font-size: 12px; }
+@media (max-width: 800px) { .products { grid-template-columns: repeat(2, 1fr); } .hero { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .topbar { padding: 0 5%; } nav { gap: 12px; } nav a { font-size: 12px; } .products { grid-template-columns: 1fr; } }

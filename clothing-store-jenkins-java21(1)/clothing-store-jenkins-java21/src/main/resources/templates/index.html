@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thread & Trend | Clothing Store</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" th:href="@{/}">THREAD <span>& TREND</span></a>
+    <nav><a th:href="@{/}">Home</a><a href="#collection">Collection</a><a href="#about">About</a></nav>
+</header>
+<main>
+    <section class="hero">
+        <div>
+            <p class="eyebrow">NEW SEASON · NEW STYLE</p>
+            <h1>Wear what<br>moves you.</h1>
+            <p class="intro">Everyday essentials and timeless styles for your wardrobe.</p>
+            <a class="cta" href="#collection">Explore collection</a>
+        </div>
+        <div class="hero-art"><span>STYLE<br>YOUR<br>STORY</span></div>
+    </section>
+    <section id="collection" class="collection">
+        <p class="eyebrow">CURATED FOR YOU</p>
+        <h2>Featured collection</h2>
+        <div class="products">
+            <article class="product" th:each="product : ${products}">
+                <div class="product-art"><span th:text="${product.category}">Category</span></div>
+                <div class="product-info">
+                    <div>
+                        <h3 th:text="${product.name}">Product name</h3>
+                        <p th:text="${product.description}">Description</p>
+                    </div>
+                    <strong th:text="'₹' + ${product.price}">₹0</strong>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>Simple pieces. Confident style.</h2>
+        <p>Thread & Trend brings together easy-to-wear clothing for everyday life.</p>
+    </section>
+</main>
+<footer>© 2026 Thread & Trend · Demo application for CI/CD practice</footer>
+</body>
+</html>
